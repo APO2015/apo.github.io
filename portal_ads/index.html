@@ -55,7 +55,7 @@ input:focus{outline:none;border-color:var(--pink);box-shadow:0 0 0 3px var(--glo
 .slider{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding:4px 2px 10px}
 .slide{flex:0 0 86%;scroll-snap-align:center;border-radius:16px;overflow:hidden;border:1px solid var(--pink);box-shadow:0 0 20px var(--glow);background:var(--card)}
 .slide .ph{height:170px;background:linear-gradient(135deg,var(--pink),var(--cyan));display:flex;align-items:center;justify-content:center;color:#fff;font-size:34px}
-.slide img,.ad img{width:100%;height:170px;object-fit:cover;display:block}
+.slide img,.ad img{width:100%;height:170px;object-fit:contain;background:#0b1220;display:block}
 .slide .tx{padding:10px 12px}
 .ad img{height:auto;aspect-ratio:16/9;border-radius:12px;margin-bottom:10px}
 .ad .co{font-weight:800;font-size:16px}
@@ -90,19 +90,19 @@ footer{text-align:center;color:var(--mute);font-size:12px;margin-top:26px}
   var ALPHA = '23456789ABCDEFGHJKMNPQRSTUVWXYZ';
 
   var T = {
-    ar: { imgspec: 'مواصفات الصورة المثالية لإعلانك: 1600×900 بكسل (16:9)، JPG أو WebP، ≤ 400 ك.ب، ألوان sRGB. ضع الشعار والنص في المنتصف (الـ60% الوسطى) لأن الحقل العلوي المتنقل يقص الأطراف.', loading: 'جارٍ التحديث…', refreshed: 'تم التحديث', name: 'العربية', portal: 'بوابة المعلنين', enter: 'أدخل كود المعلن', code: 'الكود', open: 'دخول', bad: 'الكود غير صحيح', typo: 'الكود فيه خطأ في الكتابة، تحقق منه', net: 'تعذّر الاتصال، حاول لاحقاً',
+    ar: { imgspec: 'مواصفات الصورة المثالية لإعلانك: 1600×900 بكسل (16:9)، JPG أو WebP، ≤ 400 ك.ب، ألوان sRGB. تظهر صورتك كاملة بلا قصّ في الحقل العلوي المتنقل وفي بطاقة الإعلان.', loading: 'جارٍ التحديث…', refreshed: 'تم التحديث', name: 'العربية', portal: 'بوابة المعلنين', enter: 'أدخل كود المعلن', code: 'الكود', open: 'دخول', bad: 'الكود غير صحيح', typo: 'الكود فيه خطأ في الكتابة، تحقق منه', net: 'تعذّر الاتصال، حاول لاحقاً',
       hello: 'أهلاً', agreement: 'اتفاقك', price: 'السعر المتفق عليه', period: 'مدة الاتفاق', from: 'من', to: 'إلى', contact: 'جهة الاتصال', phone: 'الهاتف', status: 'حالة الاتفاق',
       running: 'جارٍ', notstarted: 'لم يبدأ بعد', expired: 'منتهٍ', paused: 'موقوف', left: 'متبقٍ', days: 'يوماً', slider: 'الحقل العلوي المتنقل (كما يظهر في البرنامج)', ads: 'إعلاناتك كما تظهر في البرنامج',
       none_slider: 'لا إعلان لك في الحقل العلوي المتنقل حالياً.', none_ads: 'لا إعلانات مسجّلة لك بعد.', readonly: 'هذه معاينة للقراءة فقط. إن وجدت خطأ في بيانات إعلانك أو مدته أو مكان ظهوره فتواصل معنا لتعديله.',
       live: 'ظاهر الآن', sched: 'لم يبدأ بعد', exp: 'انتهت مدته', off: 'موقوف', top: 'ضمن الحقل العلوي المتنقل', notop: 'غير موجود في الحقل العلوي', featuredUntil: 'مميَّز حتى', display: 'مدة الظهور', open_end: 'مفتوحة',
       refresh: 'تحديث', updated: 'آخر تحديث', logout: 'خروج', call: 'اتصال', wa: 'واتساب', map: 'الخريطة', web: 'الموقع', video: 'فيديو', theme: 'المظهر', cat_Dental_Equipment: 'مواد وأجهزة', cat_Dental_Labs: 'معامل أسنان', cat_Clinics_Centers: 'مراكز وعيادات', place: 'مكان وحالة الظهور', noimg: 'بلا صورة', foot: 'APO Digital Lab — بوابة المعلنين' },
-    en: { imgspec: 'Ideal image for your ad: 1600×900 px (16:9), JPG or WebP, ≤ 400 KB, sRGB. Keep the logo and text in the centre 60% because the top moving banner crops the edges.', loading: 'Refreshing…', refreshed: 'Updated', name: 'English', portal: 'Advertisers Portal', enter: 'Enter your advertiser code', code: 'Code', open: 'Sign in', bad: 'Invalid code', typo: 'The code has a typo, please check it', net: 'Connection failed, try again later',
+    en: { imgspec: 'Ideal image for your ad: 1600×900 px (16:9), JPG or WebP, ≤ 400 KB, sRGB. Your image is shown whole, without cropping, in the top banner and the ad card.', loading: 'Refreshing…', refreshed: 'Updated', name: 'English', portal: 'Advertisers Portal', enter: 'Enter your advertiser code', code: 'Code', open: 'Sign in', bad: 'Invalid code', typo: 'The code has a typo, please check it', net: 'Connection failed, try again later',
       hello: 'Welcome', agreement: 'Your agreement', price: 'Agreed price', period: 'Agreement period', from: 'From', to: 'To', contact: 'Contact', phone: 'Phone', status: 'Agreement status',
       running: 'Running', notstarted: 'Not started yet', expired: 'Expired', paused: 'Paused', left: 'left', days: 'day(s)', slider: 'Top moving banner (as shown in the app)', ads: 'Your ads as they appear in the app',
       none_slider: 'You have no ad in the top moving banner right now.', none_ads: 'No ads registered for you yet.', readonly: 'This is a read-only preview. If you find a mistake in your ad data, period or placement, contact us to fix it.',
       live: 'Live now', sched: 'Not started', exp: 'Expired', off: 'Paused', top: 'In the top moving banner', notop: 'Not in the top banner', featuredUntil: 'Featured until', display: 'Display period', open_end: 'open',
       refresh: 'Refresh', updated: 'Last update', logout: 'Sign out', call: 'Call', wa: 'WhatsApp', map: 'Map', web: 'Website', video: 'Video', theme: 'Theme', cat_Dental_Equipment: 'Dental Equipment', cat_Dental_Labs: 'Dental Labs', cat_Clinics_Centers: 'Clinics & Centers', place: 'Placement & visibility', noimg: 'No image', foot: 'APO Digital Lab — Advertisers Portal' },
-    fr: { imgspec: 'Image idéale pour votre annonce : 1600×900 px (16:9), JPG ou WebP, ≤ 400 Ko, sRVB. Gardez logo et texte dans les 60 % centraux : la bannière du haut rogne les bords.', loading: 'Actualisation…', refreshed: 'Actualisé', name: 'Français', portal: 'Portail annonceurs', enter: 'Saisissez votre code annonceur', code: 'Code', open: 'Entrer', bad: 'Code invalide', typo: 'Le code contient une faute, vérifiez-le', net: 'Connexion impossible, réessayez plus tard',
+    fr: { imgspec: 'Image idéale pour votre annonce : 1600×900 px (16:9), JPG ou WebP, ≤ 400 Ko, sRVB. Votre image est affichée en entier, sans rognage, dans la bannière du haut et dans la carte.', loading: 'Actualisation…', refreshed: 'Actualisé', name: 'Français', portal: 'Portail annonceurs', enter: 'Saisissez votre code annonceur', code: 'Code', open: 'Entrer', bad: 'Code invalide', typo: 'Le code contient une faute, vérifiez-le', net: 'Connexion impossible, réessayez plus tard',
       hello: 'Bienvenue', agreement: 'Votre accord', price: 'Prix convenu', period: 'Période de l’accord', from: 'Du', to: 'Au', contact: 'Contact', phone: 'Téléphone', status: 'État de l’accord',
       running: 'En cours', notstarted: 'Pas encore commencé', expired: 'Terminé', paused: 'En pause', left: 'restant(s)', days: 'jour(s)', slider: 'Bannière mobile du haut (comme dans l’application)', ads: 'Vos annonces telles qu’elles apparaissent dans l’application',
       none_slider: 'Aucune annonce de votre part dans la bannière du haut pour le moment.', none_ads: 'Aucune annonce enregistrée pour vous.', readonly: 'Ceci est un aperçu en lecture seule. Si vous trouvez une erreur dans vos données, la période ou l’emplacement, contactez-nous pour la corriger.',
@@ -199,12 +199,32 @@ footer{text-align:center;color:var(--mute);font-size:12px;margin-top:26px}
   }
   function catLabel(c) { var k = 'cat_' + String(c || '').replace(/[^A-Za-z]+/g, '_'); return T[lang][k] || c || ''; }
 
+  function social(kind, raw) {
+    var v = String(raw || '').trim(); if (!v) return null;
+    if (/^https?:\/\//i.test(v)) return safeUrl(v);
+    if (/^(www\.|t\.me\/|wa\.me\/)/i.test(v) || /^[\w-]+(\.[\w-]+)+\//.test(v)) return safeUrl('https://' + v);
+    var h = v.replace(/\s/g, '').replace(/^@/, ''); if (!h) return null;
+    var m = { facebook: 'https://www.facebook.com/', instagram: 'https://www.instagram.com/', twitter: 'https://x.com/', tiktok: 'https://www.tiktok.com/@', telegram: 'https://t.me/', youtube: 'https://www.youtube.com/@' };
+    return m[kind] ? safeUrl(m[kind] + encodeURIComponent(h)) : null;
+  }
   function linksOf(a) {
     var h = '';
     if (a.phone) h += '<a class="ltr" href="tel:' + esc(digits(a.phone)) + '">📞 ' + esc(t('call')) + '</a>';
     if (a.whatsapp) h += '<a href="https://wa.me/' + esc(digits(a.whatsapp).replace(/^\+/, '')) + '" target="_blank" rel="noopener">💬 ' + esc(t('wa')) + '</a>';
     [['map_url', '📍', 'map'], ['website_url', '🌐', 'web'], ['video_url', '🎬', 'video']].forEach(function (x) { var u = safeUrl(a[x[0]]); if (u) h += '<a href="' + esc(u) + '" target="_blank" rel="noopener">' + x[1] + ' ' + esc(t(x[2])) + '</a>'; });
-    [['facebook_url', 'Facebook'], ['instagram_url', 'Instagram'], ['youtube_url', 'YouTube'], ['twitter_url', 'X']].forEach(function (x) { var u = safeUrl(a[x[0]]); if (u) h += '<a href="' + esc(u) + '" target="_blank" rel="noopener">🔗 ' + x[1] + '</a>'; });
+    [['facebook_url', 'Facebook', 'facebook'], ['instagram_url', 'Instagram', 'instagram'], ['youtube_url', 'YouTube', 'youtube'], ['twitter_url', 'X', 'twitter'], ['telegram_url', 'Telegram', 'telegram'], ['tiktok_url', 'TikTok', 'tiktok']].forEach(function (x) { var u = social(x[2], a[x[0]]); if (u) h += '<a href="' + esc(u) + '" target="_blank" rel="noopener">🔗 ' + x[1] + '</a>'; });
+    var ex = a.extra_links; if (typeof ex === 'string') { try { ex = JSON.parse(ex); } catch (e) { ex = []; } }
+    (Array.isArray(ex) ? ex : []).slice(0, 20).forEach(function (e) {
+      var v = String((e && e.value) || '').trim(); if (!v) return; var lb = String((e && e.label) || v).trim() || v;
+      var href = null;
+      if (/^https?:\/\//i.test(v)) href = safeUrl(v);
+      else if (/^www\./i.test(v)) href = safeUrl('https://' + v);
+      else if (/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v)) href = 'mailto:' + v;
+      else if (/^\+?[\d\s\-().]{7,}$/.test(v)) href = 'tel:' + digits(v);
+      else if (/(خريط|عنوان|موقع|map|address|adresse|carte)/i.test(lb)) href = 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(v);
+      if (href) h += '<a href="' + esc(href) + '" target="_blank" rel="noopener">🔗 ' + esc(lb) + '</a>';
+      else h += '<a href="#" class="ltr" onclick="return false" title="' + esc(v) + '">🔗 ' + esc(lb) + ': ' + esc(v) + '</a>';
+    });
     return h ? '<div class="links">' + h + '</div>' : '';
   }
 
