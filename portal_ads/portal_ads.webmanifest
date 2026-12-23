@@ -1,6 +1,6 @@
 {
- "name": "APO Advertisers Portal",
- "short_name": "APO Ads",
+ "name": "APO Adv",
+ "short_name": "APO Adv",
  "description": "بوابة المعلنين — APO-Digital Lab",
  "start_url": "./index.html",
  "id": "./index.html",
