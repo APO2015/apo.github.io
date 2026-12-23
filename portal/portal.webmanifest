@@ -1,6 +1,6 @@
 {
- "name": "APO Client Portal",
- "short_name": "Client Portal",
+ "name": "APO Client",
+ "short_name": "APO Client",
  "description": "بوابة العميل — متابعة الحالات والفواتير",
  "start_url": "./portal.html",
  "id": "./portal.html",
