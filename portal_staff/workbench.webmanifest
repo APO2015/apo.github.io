@@ -1,6 +1,6 @@
 {
- "name": "APO Workbench",
- "short_name": "Workbench",
+ "name": "APO DT",
+ "short_name": "APO DT",
  "description": "ورشة الفني",
  "start_url": "./workbench.html",
  "scope": "./",

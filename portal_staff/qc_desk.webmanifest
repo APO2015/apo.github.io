@@ -1,6 +1,6 @@
 {
- "name": "APO Quality Control",
- "short_name": "Quality Control",
+ "name": "APO QC",
+ "short_name": "APO QC",
  "description": "بوابة مراقب الجودة",
  "start_url": "./qc_desk.html",
  "scope": "./",

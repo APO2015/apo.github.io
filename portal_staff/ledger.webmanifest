@@ -1,6 +1,6 @@
 {
- "name": "APO Ledger",
- "short_name": "Ledger",
+ "name": "APO Acc",
+ "short_name": "APO Acc",
  "description": "دفتر المحاسب",
  "start_url": "./ledger.html",
  "scope": "./",
